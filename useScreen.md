@@ -1,4 +1,3 @@
-# useScreen
 useScreen is how you initialize your React component as a *dynamic component* and allow yourself to easily change out views.
 Returns a JSX Element based on the current screen size.
 
